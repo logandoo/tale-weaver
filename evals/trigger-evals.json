@@ -1,0 +1,126 @@
+[
+  {
+    "query": "帮我把创作公约更新一下，第8章刚写完",
+    "should_trigger": true
+  },
+  {
+    "query": "继续写下一章",
+    "should_trigger": true
+  },
+  {
+    "query": "写第12章，主角要去找那个神秘人",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我开一本新书，题材是都市修仙，主角女性",
+    "should_trigger": true
+  },
+  {
+    "query": "检查一下最近几章的人物状态有没有对不上的地方",
+    "should_trigger": true
+  },
+  {
+    "query": "我改了主角的性格设定，帮我同步到所有相关文件",
+    "should_trigger": true
+  },
+  {
+    "query": "新开一部连载，20章左右，情色向，你帮我规划大纲和人物",
+    "should_trigger": true
+  },
+  {
+    "query": "接着上次写到的夜泉场景往下写",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我把伏笔台账整理一下，看看哪些伏笔还没回收",
+    "should_trigger": true
+  },
+  {
+    "query": "这本写到第18章了，帮我做一次卷末对账和归档",
+    "should_trigger": true
+  },
+  {
+    "query": "继续写",
+    "should_trigger": true
+  },
+  {
+    "query": "夜泉现在写到第8章了，帮我对一下前面的人物状态有没有bug",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我把这本小说的道具清单理一下，蓝绳、药包这些都在谁手里",
+    "should_trigger": true
+  },
+  {
+    "query": "大明神医的露骨程度是低，帮我写第2章",
+    "should_trigger": true
+  },
+  {
+    "query": "这个目录里已经有前5章的正文了，帮我初始化设定卡",
+    "should_trigger": true
+  },
+  {
+    "query": "init 一下这个小说项目，根据已有章节反推人物设定",
+    "should_trigger": true
+  },
+  {
+    "query": "我想开一本都市修仙的新书，但设定还没想清楚，帮我初始化立项",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我初始化一个 Python 爬虫项目",
+    "should_trigger": false
+  },
+  {
+    "query": "把这段翻译成英文",
+    "should_trigger": false
+  },
+  {
+    "query": "分析一下《三体》的叙事结构",
+    "should_trigger": false
+  },
+  {
+    "query": "写一篇知乎回答：如何评价某部电影",
+    "should_trigger": false
+  },
+  {
+    "query": "给我写一首关于秋天的诗",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我校对这篇论文的语法和格式",
+    "should_trigger": false
+  },
+  {
+    "query": "写个产品发布会演讲稿",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我写一封辞职信",
+    "should_trigger": false
+  },
+  {
+    "query": "总结这份文档的重点",
+    "should_trigger": false
+  },
+  {
+    "query": "这个技能的原理是什么，怎么触发的",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我写个电商促销文案",
+    "should_trigger": false
+  },
+  {
+    "query": "写一篇800字的短篇小说，主题是离别",
+    "should_trigger": false
+  },
+  {
+    "query": "给幼儿园小朋友写个睡前故事",
+    "should_trigger": false
+  },
+  {
+    "query": "写一篇《三体》的读后感",
+    "should_trigger": false
+  }
+]
